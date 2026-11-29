@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/autotest-practice-n1.iml" filepath="$PROJECT_DIR$/.idea/autotest-practice-n1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/mshop_at.iml" filepath="$PROJECT_DIR$/.idea/mshop_at.iml" />
     </modules>
   </component>
 </project>
