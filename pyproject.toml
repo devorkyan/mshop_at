@@ -5,6 +5,12 @@ description = "Автотесты для тестового проекта ми�
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "allure-pytest>=2.16.2",
+    "faker>=40.69.0",
+    "httpx>=0.29.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
     "pytest>=9.2.0",
     "requests>=2.34.2",
 ]
@@ -17,3 +23,4 @@ dev = [
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+addopts = "--alluredir=allure-results"
